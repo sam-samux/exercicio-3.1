@@ -52,6 +52,26 @@ Este documento descreve o serviço como ele aparece nas fontes. Não avalia culp
 
 As etapas E1 a E9 são as do relatório. E4 e E5 estão juntas porque a fonte descreve CPF e menu no mesmo passo.
 
+### Visão geral
+
+Resumo da matriz detalhada, que vem logo abaixo. "—" indica que nada foi documentado para a célula; [NE], que foi procurado e não encontrado.
+
+| Camada \ Etapa | 1. Antes de ligar | 2. Liga | 3. Identifica-se e ouve a URA | 4. Espera na fila | 5. Fala com atendente | 6. Encerra | 7. Depois |
+|---|---|---|---|---|---|---|---|
+| **Evidências Físicas** | requerimento, notificação, apps, FAQ [F] | gravação de entrada [NE] | pedido de CPF, menu e mensagem em áudio [R] | aviso de fila [R] | voz do atendente [R] | protocolo ou SMS [NE] | resultado do recurso, crédito [F] |
+| **Ações do Cidadão** | vê que a parcela não caiu e busca o telefone [R] | disca 0800 726 0207 [F] | digita CPF e escolhe opção [R] | espera ou desiste [R] | explica o caso [R] | ouve o desfecho [R] | leva o caso ao MTE [I] ou religa [R] |
+| — *Linha de Interação* — | | | | | | | |
+| **Frontstage** (perceptível) | canais da Caixa e do MTE [F] | URA atende 24 h [F] | URA pede CPF e informa a situação [R] | URA transfere [R] | atendente informa e orienta [R] | atendente ou URA encerra [R] | SAC, gov.br, 158, SINE [F] |
+| — *Linha de Visibilidade* — | | | | | | | |
+| **Backstage** (invisível) | **MTE** habilita e emite; **Caixa** valida e paga [F] | gestão de picos [NE] | **Caixa** localiza o cadastro [R] | **Caixa** distribui chamadas [R] | **Caixa** consulta sistemas; nível 2 [R] | **Caixa** registra [R] | **MTE** julga recurso; **Caixa** refaz crédito rejeitado [F] |
+| — *Linha de Interação Interna* — | | | | | | | |
+| **Processos de Suporte** | Empregador Web, eSocial, CNIS, lote semanal [F] | URA [F], PABX/ACD [R] | base consultada [NE] | PABX/ACD [R] | SISDE, SIISO [R] | CRM [NE] | lote semanal, movimento diário [F] |
+| **⚠ Fail points** | **dados de vínculo divergentes (F2)**; canal com nomes diferentes (F4); notificação não vista (F5); parcela devolvida ou não creditada (F7); número ou horário errado (F29) | barreira de acesso (F18, vai até a etapa 5); fora do horário (F29) | resposta sem causa (F11); menu linear (F12); CPF não localizado (F16) | espera sem previsão (F13) | bloqueio mal explicado (F14); repetição de dados (F15); sistema fora do ar (F17); encaminhamento ao MTE (F8) | — | **recurso demorado (F1)**; ida e volta Caixa-MTE (F8) |
+
+Em negrito, na última linha, as duas falhas mais bem comprovadas. Isso não indica gravidade.
+
+### Matriz detalhada
+
 | Camada | Antes (E1-E2) | Ligar (E3) | Identificar-se e ouvir (E4-E5) | Esperar (E6) | Falar com atendente (E7) | Encerrar (E8) | Depois (E9) |
 |---|---|---|---|---|---|---|---|
 | **EVIDÊNCIAS FÍSICAS** | Requerimento entregue pelo empregador; notificação digital [F] ⚠ F5. Telas da CTPS Digital e dos apps; FAQ e lista de telefones [F] ⚠ F4 | Gravação de entrada: texto [NE] | Pedido de CPF, menu e mensagem de situação, só em áudio [R] | Aviso de fila sem previsão nem posição [R] ⚠ F13 | Fala do atendente [R]; roteiro [NE] | Protocolo, SMS ou resumo [NE] | Notificação ou resultado do recurso; crédito e comprovante, se houver [F] |
