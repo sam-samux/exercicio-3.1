@@ -1,6 +1,6 @@
 # Exercício 3.1 — Service Blueprint AS-IS de um Serviço Público
 
-**Aluno:** _Seu Nome Completo Aqui_
+**Aluno:** Samuel Mendes da Silva
 **Disciplina:** IDP-TD 2026
 **Serviço escolhido:** Atendimento ao Seguro-Desemprego pela URA da Caixa
 
