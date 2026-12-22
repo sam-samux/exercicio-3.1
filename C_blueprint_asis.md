@@ -274,7 +274,7 @@ Uma ou duas ligações mostram **o que pode acontecer**, não o que costuma acon
 
 ## 11. Referências do método
 
-Citadas de memória. **Confira os dados bibliográficos antes de usar.**
+Referências conferidas pelo autor em 21/12/2026.
 
 - SHOSTACK, G. L. Designing services that deliver. *Harvard Business Review*, 1984.
 - KINGMAN-BRUNDAGE, J. The ABC's of service system blueprinting. 1989.
